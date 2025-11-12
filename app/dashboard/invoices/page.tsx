@@ -1,4 +1,5 @@
 import { Suspense } from "react";
+import { Metadata } from "next";
 
 import { fetchInvoicesPages } from "@/app/lib/data";
 import { lusitana } from "@/app/ui/fonts";
@@ -8,6 +9,9 @@ import Table from "@/app/ui/invoices/table";
 import Search from "@/app/ui/search";
 import { InvoicesTableSkeleton } from "@/app/ui/skeletons";
 
+export const metadata: Metadata = {
+  title: "Invoices",
+};
 export default async function Page(props: {
   searchParams?: Promise<{
     query?: string;
